@@ -15,13 +15,13 @@
 
   <div class="nav-item">
     <a href="destinations.html">Destinations <span class="arrow">▾</span></a>
-    <ul class="dropdown">
-      <li><a href="#">Indonesia</a></li>
-      <li><a href="#">Thailand</a></li>
-      <li><a href="#">Vietnam</a></li>
-      <li><a href="#">Cambodia</a></li>
-      <li><a href="#">Maldives</a></li>
-    </ul>
+<ul class="dropdown">
+  <li><a href="destinations.html#indonesia">Indonesia</a></li>
+  <li><a href="destinations.html#thailand">Thailand</a></li>
+  <li><a href="destinations.html#vietnam">Vietnam</a></li>
+  <li><a href="destinations.html#cambodia">Cambodia</a></li>
+  <li><a href="destinations.html#maldives">Maldives</a></li>
+</ul>
   </div>
 
   <div class="nav-item">
@@ -46,7 +46,7 @@
     <a href="about.html">About Us <span class="arrow">▾</span></a>
     <ul class="dropdown">
       <li><a href="about.html">ASIA Escapes</a></li>
-      <li><a href="#">Our Philosophy</a></li>
+      <li><a href="#">Our Process</a></li>
       <li><a href="#">Pricing Guide</a></li>
     </ul>
   </div>
@@ -104,37 +104,39 @@
 
     <div class="destinations-cards">
 
-      <div class="destination-card">
-        <img src="images/indonesia.jpg" alt="Indonesia">
-        <h3>Indonesia</h3>
-        <p>The ultimate island adventure.</p>
-      </div>
+      <a href="destinations.html#indonesia" class="destination-card">
+       <img src="images/indonesia.jpg" alt="Indonesia">
+       <h3>Indonesia</h3>
+       <p>The ultimate island adventure.</p>
+      </a>
 
-      <div class="destination-card">
+
+      <a href="destinations.html#thailand" class="destination-card">
         <img src="images/thailand.jpg" alt="Thailand">
         <h3>Thailand</h3>
         <p>A feast for the senses.</p>
-      </div>
+      </a>
 
-      <div class="destination-card">
-        <img src="images/vietnam.jpg" alt="Vietnam">
-        <h3>Vietnam</h3>
-        <p>Timeless beauty, modern soul.</p>
-      </div>
 
-      <div class="destination-card">
-        <img src="images/cambodia.jpg" alt="Cambodia">
-        <p>Ancient wonders, untold stories.</p>
-        <h3>Cambodia</h3>
-      </div>
+      <a href="destinations.html#vietnam" class="destination-card">
+       <img src="images/vietnam.jpg" alt="Vietnam">
+       <h3>Vietnam</h3>
+       <p>Timeless beauty, modern soul.</p>
+      </a>
 
-      <div class="destination-card">
-        <img src="images/maldives.jpg" alt="Maldives">
-        <h3>Maldives</h3>
-        <p>Pure, unfiltered luxury.</p>
-      </div>
+      <a href="destinations.html#cambodia" class="destination-card">
+       <img src="images/cambodia.jpg" alt="Cambodia">
+       <h3>Cambodia</h3>
+       <p>Ancient wonders, untold stories.</p>
+      </a>
 
-    </div>
+
+      <a href="destinations.html#maldives" class="destination-card">
+       <img src="images/maldives.jpg" alt="Maldives">
+       <h3>Maldives</h3>
+       <p>Pure, unfiltered luxury.</p>
+      </a>
+
 
     <button class="arrow right">&#10095;</button>
 
@@ -260,39 +262,55 @@
   <img src="images/award5.png" alt="Cultural Tourism Seal">
 </div>
 
-  <div class="footer-content">
+<div class="footer-content">
 
-    <div class="footer-links">
-      <div class="footer-column">
-        <h4>Plan Your Trip</h4>
-        <a href="enquiry.html">Enquiry</a>
-        <a href="#">Our Process</a>
-      </div>
-
-      <div class="footer-column">
-        <h4>Information</h4>
-        <a href="#">Pricing</a>
-        <a href="#">Terms & Conditions</a>
-      </div>
-
-      <div class="footer-column">
-        <h4>About Us</h4>
-        <a href="about.html">ASIA Escapes</a>
-      </div>
-
-      <div class="footer-column">
-        <h4>Socials</h4>
-        <a href="#">Instagram</a>
-        <a href="#">Facebook</a>
-        <a href="#">X</a>
-      </div>
+  <!-- LEFT: Links -->
+  <div class="footer-links">
+    <div class="footer-column">
+      <h4>Plan Your Trip</h4>
+      <a href="enquiry.html">Enquiry</a>
+      <a href="#">Our Process</a>
     </div>
 
-    <div class="footer-logo">
-      <img src="images/logo2.png" alt="ASIA Escapes logo">
+    <div class="footer-column">
+      <h4>Information</h4>
+      <a href="#">Pricing</a>
+      <a href="#">Terms & Conditions</a>
     </div>
 
+    <div class="footer-column">
+      <h4>About Us</h4>
+      <a href="about.html">ASIA Escapes</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Socials</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">X</a>
+    </div>
   </div>
+
+  <!-- MIDDLE: Newsletter -->
+  <div class="footer-newsletter">
+    <h4>Subscribe to our Newsletter</h4>
+    <p>Travel inspiration, destination guides and exclusive offers.</p>
+
+    <form class="newsletter-form">
+      <input type="text" placeholder="First name" required>
+      <input type="text" placeholder="Last name" required>
+      <input type="email" placeholder="Email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+
+  <!-- RIGHT: Logo -->
+  <div class="footer-logo">
+    <img src="images/logo2.png" alt="ASIA Escapes logo">
+  </div>
+
+</div>
+
 
   <div class="footer-bottom">
     <p>© 2026 ASIA Escapes. All rights reserved.</p>
